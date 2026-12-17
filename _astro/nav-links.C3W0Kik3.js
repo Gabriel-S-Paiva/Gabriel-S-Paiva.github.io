@@ -1,0 +1,1 @@
+var e=[{href:`/`,label:`Home`},{href:`/about`,label:`About`},{href:`/showcase`,label:`Showcase`},{href:`/blog`,label:`Blog`}],t={dark:`/cv-dark.pdf`,light:`/cv-light.pdf`}.dark,n=`Gabriel-Paiva-CV.pdf`;function r(e,t){let n=t.length>1?t.replace(/\/$/,``):t;return e===`/`?n===`/`:n===e||n.startsWith(e+`/`)}export{e as i,t as n,r,n as t};
